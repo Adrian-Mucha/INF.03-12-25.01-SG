@@ -1,0 +1,56 @@
+*{
+    font-style: verdana;
+    
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+body{
+    color: white;
+     background: linear-gradient(teal, aliceblue);
+
+}
+a{
+    font-size: 130%;
+    padding: 30px;
+    color: white;
+}
+ul{
+    list-style-type: none;
+     display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 50PX;
+   
+}
+header{
+    background-color: rgba(160, 82,45,  0.6);
+    padding: 10PX;
+    margin-top: 100px;
+    border-top-left-radius:15px;
+    border-top-right-radius:15px;
+    text-align: center;
+}
+main{
+    background-color: sandybrown;
+    padding: 30px;
+    text-align: center;
+}
+footer{
+    background-color: sienna;
+    padding: 30px;
+    border-end-end-radius: 15px;
+    
+}
+h1{
+    text-shadow: 2px 2px #000;
+
+}
+table{
+    margin: auto;
+    width: 70%;
+    background-color: sienna;
+    text-align: center;
+}

@@ -1,0 +1,7 @@
+SELECT rodzaj, nazwa, gramatura, cena from wyroby WHERE rodzaj like "inne";
+
+SELECT rodzaj from wyroby order BY rodzaj ASC;
+
+SELECT id, nazwa from wyroby where nazwa LIKE "%chałka%";
+
+SELECT AVG(Cena) as średnia_cena, rodzaj FROM wyroby group by rodzaj;
